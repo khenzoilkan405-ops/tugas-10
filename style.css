@@ -1,0 +1,49 @@
+body {
+  background: #111;
+  color: white;
+  font-family: Arial;
+}
+
+.parent {
+  width: 90%;
+  margin: auto;
+}
+
+.child {
+  margin-bottom: 30px;
+}
+
+.headline img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.headline h2 {
+  margin-top: 10px;
+}
+
+.berita {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.card {
+  background: #1c1c1c;
+  border-radius: 10px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+
+.kategori {
+  font-size: 12px;
+  color: gray;
+  margin: 5px 10px;
+}
+
+.judul {
+  margin: 10px;
+}
